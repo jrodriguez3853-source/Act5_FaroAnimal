@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Faro Animal | Biblioteca de interfaz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a class="skip" href="#contenido">Saltar al contenido</a>
+    <header class="masthead">
+        <div class="wrap topbar">
+            <a class="brand" href="#contenido"><span class="mark" aria-hidden="true">✳</span> FARO<span>animal</span></a>
+            <nav aria-label="Componentes">
+                <a href="#fichas">Fichas</a>
+                <a href="#registro">Registro</a>
+                <a href="#sistema">Sistema visual</a>
+            </nav>
+        </div>
+    </header>
+    <main id="contenido" class="wrap">
+        <section class="intro" aria-labelledby="titulo">
+            <div>
+                <p class="eyebrow">LABORATORIO DE INTERFACES / 01</p>
+                <h1 id="titulo">Cada rescate<br> merece un rumbo.</h1>
+                <p>Componentes para identificar necesidades, registrar ingresos y comunicar prioridades con claridad.</p>
+                <a class="btn btn-primary" href="#registro">Explorar registro <span aria-hidden="true">↗</span></a>
+            </div>
+            <div class="poster" aria-hidden="true">
+                <svg viewBox="0 0 320 220" role="presentation">
+                    <circle cx="160" cy="100" r="86" fill="#f9df7b"/>
+                    <path d="M160 18 L40 190 H280 Z" fill="#d0c5ff" opacity=".8"/>
+                    <path d="M96 179 Q96 133 125 128 L117 88 Q115 66 139 78 L160 99 L181 78 Q205 66 203 88 L195 128 Q224 133 224 179 Z" fill="#3d2d70"/>
+                    <circle cx="145" cy="128" r="5" fill="white"/><circle cx="175" cy="128" r="5" fill="white"/>
+                    <path d="M152 144 Q160 151 168 144" stroke="white" stroke-width="3" fill="none" stroke-linecap="round"/>
+                    <path d="M24 190 H296" stroke="#3d2d70" stroke-width="2"/>
+                </svg>
+                <span>ORIENTAR · PROTEGER · ADOPTAR</span>
+            </div>
+        </section>
+        <section id="fichas" aria-labelledby="fichas-titulo">
+            <div class="section-head"><span class="number">01</span><h2 id="fichas-titulo">Fichas de seguimiento</h2><p>Datos de demostración</p></div>
+            <div class="card-grid">
+                <article class="card">
+                    <div class="card-top"><span class="case-id">FA / 024</span><span class="badge badge-high">Alta</span></div>
+                    <div class="animal-art art-dog" aria-hidden="true"><svg viewBox="0 0 100 70"><path d="M25 23 Q15 5 7 22 L12 53 Q20 64 31 49 M75 23 Q85 5 93 22 L88 53 Q80 64 69 49" fill="#bca3f2"/><ellipse cx="50" cy="38" rx="31" ry="28" fill="#fff8df"/><circle cx="39" cy="32" r="3" fill="#2a2540"/><circle cx="61" cy="32" r="3" fill="#2a2540"/><ellipse cx="50" cy="43" rx="6" ry="4" fill="#2a2540"/></svg></div>
+                    <h3>Pixel</h3><p>Canino · 2 años</p><dl><dt>Estado</dt><dd>Evaluación veterinaria</dd><dt>Sector</dt><dd>Centro</dd></dl>
+                </article>
+                <article class="card">
+                    <div class="card-top"><span class="case-id">FA / 025</span><span class="badge badge-medium">Media</span></div>
+                    <div class="animal-art art-cat" aria-hidden="true"><svg viewBox="0 0 100 70"><path d="M20 36 L19 7 L43 20 L57 20 L81 7 L80 36 Q91 66 50 66 Q9 66 20 36" fill="#f8d875"/><circle cx="38" cy="39" r="3" fill="#2a2540"/><circle cx="62" cy="39" r="3" fill="#2a2540"/><path d="M46 49 L54 49 L50 54 Z" fill="#2a2540"/></svg></div>
+                    <h3>Ámbar</h3><p>Felino · 1 año</p><dl><dt>Estado</dt><dd>Recuperación</dd><dt>Sector</dt><dd>Norte</dd></dl>
+                </article>
+                <article class="card">
+                    <div class="card-top"><span class="case-id">FA / 026</span><span class="badge badge-low">Baja</span></div>
+                    <div class="animal-art art-rabbit" aria-hidden="true"><svg viewBox="0 0 100 70"><ellipse cx="38" cy="19" rx="10" ry="19" fill="#b5ddd0"/><ellipse cx="62" cy="19" rx="10" ry="19" fill="#b5ddd0"/><ellipse cx="50" cy="46" rx="29" ry="23" fill="#e2f5ee"/><circle cx="39" cy="43" r="3" fill="#2a2540"/><circle cx="61" cy="43" r="3" fill="#2a2540"/><path d="M46 52 L54 52 L50 56 Z" fill="#2a2540"/></svg></div>
+                    <h3>Copito</h3><p>Conejo · 8 meses</p><dl><dt>Estado</dt><dd>Disponible para adopción</dd><dt>Sector</dt><dd>Sur</dd></dl>
+                </article>
+            </div>
+        </section>
+        <section id="registro" aria-labelledby="registro-titulo">
+            <div class="section-head"><span class="number">02</span><h2 id="registro-titulo">Registro de ingreso</h2><p>Controles interactivos</p></div>
+            <div class="registration">
+                <aside class="form-aside"><span class="eyebrow">FORM / A</span><h3>Información esencial</h3><p>Los campos obligatorios permiten demostrar la validación nativa del navegador. El formulario no guarda datos de forma permanente.</p><div class="badge badge-medium">* Campo obligatorio</div></aside>
+                <form class="form" action="index.html#registro" method="get">
+                    <div class="field"><label for="nombre">Nombre del animal *</label><input id="nombre" name="nombre" type="text" placeholder="Ej. Sol" required maxlength="60"></div>
+                    <div class="field"><label for="especie">Especie *</label><select id="especie" name="especie" required><option value="">Seleccionar especie</option><option>Canino</option><option>Felino</option><option>Otro</option></select></div>
+                    <div class="field"><label for="sector">Sector *</label><input id="sector" name="sector" type="text" placeholder="Barrio o localidad" required maxlength="80"></div>
+                    <div class="field"><label for="prioridad">Prioridad *</label><select id="prioridad" name="prioridad" required><option value="">Seleccionar urgencia</option><option>Alta</option><option>Media</option><option>Baja</option></select></div>
+                    <div class="actions"><button class="btn btn-primary" type="submit">Registrar demostración</button><button class="btn btn-secondary" type="reset">Restablecer</button><button class="btn btn-danger" type="reset">Descartar datos</button></div>
+                </form>
+            </div>
+        </section>
+        <section id="sistema" aria-labelledby="sistema-titulo">
+            <div class="section-head"><span class="number">03</span><h2 id="sistema-titulo">Lenguaje visual</h2><p>Tokens reutilizables</p></div>
+            <div class="palette">
+                <div class="swatch primary"><span>Primario</span><code>#3D2D70</code></div>
+                <div class="swatch secondary"><span>Secundario</span><code>#F9DF7B</code></div>
+                <div class="swatch success"><span>Éxito</span><code>#17624D</code></div>
+                <div class="swatch error"><span>Error</span><code>#A32D45</code></div>
+                <div class="swatch warning"><span>Advertencia</span><code>#80510D</code></div>
+            </div>
+        </section>
+    </main>
+    <footer class="wrap footer"><span>FARO ANIMAL / UI KIT 1.0</span><span>HTML5 + CSS3 · Demostración académica</span></footer>
+</body>
+</html>
